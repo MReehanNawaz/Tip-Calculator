@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.mb-3 {
+    margin: 20px;
+}
+
+.abc {
+
+    border-radius: 20px;
+
+    height: 500px;
+}
+
+.btn {
+    margin-left: 200px;
+    border-radius: 15px;
+}
+
+.btn:hover {
+    box-shadow: 0 0 5px;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+    background-color: green;
+}
+
+#status {
+    margin: 20px;
+    box-shadow: 0 0 20px;
+    border-radius: 10px;
+    height: 450px;
+    background-color: #C7DBDA;
+    margin-top: 20px;
+
+}
+
+#total:hover {
+    transform: rotateY(360deg);
+    transition: 2s;
+
+}
+
+#total {
+    margin: 10px;
+    font-size: 25px;
+
+}
+
+#bill {
+    font-weight: bold;
+    border-style: solid;
+    border-color: black;
+}
+
+#percentage {
+    font-weight: bold;
+    border-style: solid;
+    border-color: black;
+}
+
+.heading {
+    margin-left: 120px;
+    margin-bottom: 30px;
+    color: purple;
+    margin-top: 5px;
+    padding: 10px;
+}
+
+.paragraph {
+    margin-left: 20px;
+    font-size: 25px;
+
+}
